@@ -6,6 +6,39 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/MainMenu.unity
+    guid: a6409c7f2b6facf48aaa47d20e646369
+  - enabled: 1
+    path: Assets/Scenes/ElementSelect.unity
+    guid: 19f100927d6d6e24c81f561b81554e9d
+  - enabled: 1
+    path: Assets/Scenes/Arenas/RiftArena.unity
+    guid: a4f2b5d31ede7c246b300cbcf42734c6
+  - enabled: 1
+    path: Assets/Scenes/Arenas/FloatingIslandArena.unity
+    guid: 23b18d4e52083494396976797f26b569
+  - enabled: 1
+    path: Assets/Scenes/Arenas/WhaleArena.unity
+    guid: 202899a1b4a197042a3ee483d1424fdc
+  - enabled: 1
+    path: Assets/Scenes/Arenas/LavaArena.unity
+    guid: 0552d318016fdb948981afe35f76f3e9
+  - enabled: 1
+    path: Assets/Scenes/Arenas/EarthArena.unity
+    guid: 689b62f8c7bb0584a90b40691e1041e1
+  - enabled: 1
+    path: Assets/Scenes/Arenas/ElectricArena.unity
+    guid: d5d6e6f5fbb5a28439fc1238fb7b18e0
+  - enabled: 1
+    path: Assets/Scenes/Arenas/CrystalArena.unity
+    guid: 8c36ae624a68a6d4795fb60c2e1473a7
+  - enabled: 1
+    path: Assets/Scenes/Arenas/PoisonArena.unity
+    guid: 32387404e04c3ac48a7bebef216087a2
+  - enabled: 1
+    path: Assets/Scenes/Arenas/MetalArena.unity
+    guid: 5b370b6a742fcaa488fff103cba9d6ff
+  - enabled: 1
+    path: Assets/Scenes/Podium.unity
+    guid: 44ed0cee733c8dc4f822f9e9b11ef65d
   m_configObjects: {}
